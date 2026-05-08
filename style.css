@@ -1,0 +1,80 @@
+
+body {
+  background: #000;
+  color: #fff;
+  font-family: Arial, sans-serif;
+}
+
+.navbar {
+  background: #111 !important;
+  border-bottom: 1px solid #333;
+}
+
+.card {
+  background: #111;
+  color: #fff;
+  border: 1px solid #333;
+}
+
+.upload-box {
+  border: 2px dashed #0d6efd;
+  background: #1a1a1a;
+  transition: 0.3s;
+}
+
+.upload-box:hover {
+  background: #222;
+}
+
+input[type="file"] {
+  background: #222;
+  color: #fff;
+  border: 1px solid #444;
+}
+
+nav a {
+  text-decoration: none;
+  margin-left: 15px;
+  font-weight: 500;
+  color: white !important;
+}
+
+nav a:hover {
+  color: #0d6efd !important;
+}
+
+.alert-success {
+  background: #0f5132;
+  color: #d1e7dd;
+  border: none;
+}
+
+.alert-warning {
+  background: #664d03;
+  color: #fff3cd;
+  border: none;
+}
+
+.alert-info {
+  background: #055160;
+  color: #cff4fc;
+  border: none;
+}
+
+.progress {
+  background: #222;
+}
+
+footer {
+  background: #111 !important;
+  border-top: 1px solid #333;
+}
+
+.btn {
+  transition: 0.3s;
+}
+
+.btn:hover {
+  transform: scale(1.05);
+  box-shadow: 0 0 15px rgba(13, 110, 253, 0.7);
+}
